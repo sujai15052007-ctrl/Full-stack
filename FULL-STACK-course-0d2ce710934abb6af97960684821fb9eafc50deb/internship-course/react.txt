@@ -1,0 +1,87 @@
+REACT
+
+* Javascript library used to build ui
+* Single page application (SPA) [Only one HTML paga is recieved and all the pages are recieved at once, so it might load the html once, but never reloads inside courtesy of everything being downloaded already]
+* Multi Page Application: Client sends request and recieves a HTML page as response
+* React uses component based architecture: re use components anywhere
+
+
+REACT USES VDOM (Virtual DOM): //Document Object Model: Tree like representation of HTML page
+
+HTML --> head
+--> body --> li
+
+virtual representation of real DOM in memory, compare the virtual DOM wrt changes and then ultimately change the actual DOM 
+*React: .jsx (Javascript), .tsx(typescript)
+
+Working:
+
+index.html -> main.jsx -> App.jsx
+
+Reach has two types of components: (1) CLASS COMPONENT (2) FUNCTIONAL COMPONENT // Every file is a .jsx extension and returns a HTML 
+
+PROPS stands for properties
+
+
+Props used to pass data fromone component to another component
+
+XSS --> Cross Site Scripting
+
+Created using cross edge scripting
+
+1. Stored XSS --> Script and store in database
+2. Reflected XSS
+3. DOM XSS
+
+Why needed: While handing out forms, hackers may use it as a gateway to inject malicious contents and to avoid that we use XSS, which is available in frameworks and react which is NOT available in HTML
+
+
+Single element --> Box Model
+Single row/ Column of multiple of elements --> Display Flux
+
+Spread Operator(...):
+
+ Instead of repeating arr 1 in arr 2, just use the var name arr1 in arr2 using spread operator, easy merge
+
+arr1 = [1, 2, 3]
+arr2 = [arr1, 4, 5, 6]
+arr3 = [arr2, 7, 8, 9, 10]
+
+obj = {name: "", age: ""}
+obj2 = {... obj, city: ""}
+obj3 = {... obj2, dob: ''}
+
+
+Controlled forms
+
+if set:
+
+[name, setName], [email, setEmail], [password, setPassword]
+
+Instead of creating a seperate state for all the variables, create onject with empty string
+
+export default -> import w/o curly braces
+export -> import with curly braces
+
+ZOD Validation:
+
+To validate input (password must habe 8 characters, name must have no numbers and all )
+
+
+LIFE CYCLE OF REACT:
+
+1. Mounting: Initial render / elements added to DOM
+2. Updating: UI changes due to state or prop update
+3. Unmounting: Removing from DOM
+
+UseEffect hook
+
+Syntax:
+
+useEffect(()=>{
+
+},[//dependacy array optional])
+
+* No dependancy array -> works on every render
+* Empty Array -> works only on initial render
+* Array have state -> works whenever state updates
